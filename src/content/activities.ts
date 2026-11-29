@@ -95,7 +95,7 @@ export const activities: Activity[] = [
     shortLabel: "Environmental Design Club",
     act: "I",
     photoCaption: "Discarded bottles and warm 3D-printed night lamps",
-    imageSrc: "/images/activities/echo-fab/05.jpg",
+    imageSrc: "/images/activities/echo-fab/hero-clear.webp",
     gallery: [
       "/images/activities/echo-fab/01.jpg",
       "/images/activities/echo-fab/02.jpg",
