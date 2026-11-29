@@ -116,7 +116,7 @@ export const activities: Activity[] = [
       {
         label: "The Refraction",
         title: "Turning Waste into Light",
-        body: "I led a team of 14 to recycle over 100 bottles a month, turning them into 3D-printed eco-lamps. We sold them and used the money to buy headlamps and donated streetlights to the village in Sichuan. Back then, I thought my mission was done. I thought I had lit their main roads and given them light.",
+        body: "I led a team of 14 to recycle on average 80 bottles a month, turning them into 3D-printed eco-lamps. We sold them and used the money to buy headlamps and donated streetlights to the village in Sichuan. Back then, I thought my mission was done. I thought I had lit their main roads and given them light.",
       },
       {
         label: "The Spectrum",
@@ -248,12 +248,12 @@ export const activities: Activity[] = [
       {
         label: "The Shadow",
         title: "Clubs in Silos",
-        body: "My school had over 150 clubs, but business clubs operated in their own bubbles, disconnected from the real business world. We were just a closed interest group. Passionate, but isolated from the real economy we wanted to understand.",
+        body: "My school had 124 clubs, but business clubs operated in their own bubbles, disconnected from the real business world. We were just a closed interest group. Passionate, but isolated from the real economy we wanted to understand.",
       },
       {
         label: "The Refraction",
         title: "Making the Circle Bigger",
-        body: "I founded the largest business club on campus, gathering 80 active members. We linked 5 schools for a 100+ participant business competition. Using YVA's network, I built a mentor mechanism that connected high school students directly with real founders and investors. The walls of the campus began to dissolve.",
+        body: "I founded the largest business club on campus, gathering 82 active members. We linked 5 schools for a 100+ participant business competition. Using YVA's network, I built a mentor mechanism that connected high school students directly with real founders and investors. The walls of the campus began to dissolve.",
       },
       {
         label: "The Spectrum",
@@ -298,7 +298,7 @@ export const activities: Activity[] = [
       {
         label: "The Spectrum",
         title: "200K+ RMB Profit",
-        body: "Through this zero-cash model, we generated over 200,000 RMB in net profit. But the true achievement was showing over 200 international clients the real China, from traditional crafts to underrated tech startups. They said, \"This is completely different from what we see in the news.\"",
+        body: "Through this zero-cash model, we generated over 200,000 RMB in net profit. But the true achievement was showing 235 international clients the real China, from traditional crafts to underrated tech startups. They said, \"This is completely different from what we see in the news.\"",
       },
       {
         label: "The Reflection",
