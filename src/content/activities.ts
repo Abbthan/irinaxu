@@ -253,12 +253,12 @@ export const activities: Activity[] = [
       {
         label: "The Refraction",
         title: "Making the Circle Bigger",
-        body: "I founded the largest business club on campus, gathering 82 active members. We linked 5 schools for a 100+ participant business competition. Using YVA's network, I built a mentor mechanism that connected high school students directly with real founders and investors. The walls of the campus began to dissolve.",
+        body: "I founded the largest business club on campus, gathering 82 active members. We linked 5+ schools for a 230+ participant business competition. Using YVA's network, I built a mentor mechanism that connected high school students directly with real founders and investors. The walls of the campus began to dissolve.",
       },
       {
         label: "The Spectrum",
-        title: "Breaking the 100+ Barrier",
-        body: "That joint competition expanded our influence to over 100 students. It was no longer a closed study group. It became a bridgehead to the real business world. Campus lights started to shine beyond the school gates.",
+        title: "Breaking the 230+ Barrier",
+        body: "That joint competition expanded our influence to over 230 students. It was no longer a closed study group. It became a bridgehead to the real business world. Campus lights started to shine beyond the school gates.",
       },
       {
         label: "The Reflection",
@@ -288,7 +288,7 @@ export const activities: Activity[] = [
       {
         label: "The Shadow",
         title: "Prejudice on Screens",
-        body: "At the end of 2024, China's 48-hour visa-free transit policy opened many doors. Foreign visitors began to pour in. Yet I noticed they still saw the country through heavy stereotypes. What they lacked wasn't a travel route, but a genuine mirror reflecting the real China.",
+        body: "At the end of 2024, China's 240-hour visa-free transit policy opened many doors. Foreign visitors began to pour in. Yet I noticed they still saw the country through heavy stereotypes. What they lacked wasn't a travel route, but a genuine mirror reflecting the real China.",
       },
       {
         label: "The Refraction",
@@ -298,7 +298,7 @@ export const activities: Activity[] = [
       {
         label: "The Spectrum",
         title: "200K+ RMB Profit",
-        body: "Through this zero-cash model, we generated over 200,000 RMB in net profit. But the true achievement was showing 235 international clients the real China, from traditional crafts to underrated tech startups. They said, \"This is completely different from what we see in the news.\"",
+        body: "Through this zero-cash model, we generated over 207,400 RMB in net profit. But the true achievement was showing 235 international clients the real China, from traditional crafts to underrated tech startups. They said, \"This is completely different from what we see in the news.\"",
       },
       {
         label: "The Reflection",
